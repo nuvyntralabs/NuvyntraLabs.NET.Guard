@@ -2,7 +2,7 @@
 
 Reject null, empty, non-positive, and out-of-range arguments at a public boundary.
 
-**Version:** 0.1.1. Not published to nuget.org yet. Do not `dotnet nuget push` from a local clone.
+**Version:** 0.1.2. Not published to nuget.org yet. Do not `dotnet nuget push` from a local clone.
 
 Docs: https://nuvyntralabs.github.io/packages/nuvyntralabs-net-guard/
 
@@ -35,6 +35,6 @@ dotnet test NuvyntraLabs.NET.Guard.sln
 
 Prefer first: `ArgumentNullException.ThrowIfNull`, then [Ardalis.GuardClauses](https://github.com/ardalis/GuardClauses).
 
-Target frameworks: `net8.0`, `net9.0`, and `net10.0`. No package dependencies. Nullable, trim, and Native AOT compatible.
+Target frameworks: `net8.0`, `net9.0`, `net10.0`, and `net11.0`. No package dependencies. Nullable, trim, and Native AOT compatible.
 
 Author: Niladri Prasad Padhy. License: MIT.
